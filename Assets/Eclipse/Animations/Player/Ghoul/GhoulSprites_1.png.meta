@@ -1,0 +1,2635 @@
+fileFormatVersion: 2
+guid: da4b83ad395c9189ead31a3a6fee7f4a
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Dead__ghost0001
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1319
+        width: 183
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73364cd6b7c4abf45ded56704261bf87
+      internalID: 3603268014575909444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0002
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1319
+        width: 183
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3beb2e2b8c736132c45590437e2ba56
+      internalID: 3056237338153675460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0003
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 1319
+        width: 186
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4946238, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b4a99f8eb90791ac6bd2d3e8ae557f3
+      internalID: 958342037232386652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0004
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1319
+        width: 185
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4918919, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ac48601d27d1497a2a64a95b122a7f
+      internalID: 704922839327954561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0005
+      rect:
+        serializedVersion: 2
+        x: 1276
+        y: 1551
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1705b9589ba6cdbfcbd3995d8ae2319a
+      internalID: 901871001008846705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0006
+      rect:
+        serializedVersion: 2
+        x: 1468
+        y: 1551
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98dae1a2b09abd817f977972081aa26f
+      internalID: 577977328875561282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0007
+      rect:
+        serializedVersion: 2
+        x: 1660
+        y: 1551
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5074045ea9a9740b2d566794762d936e
+      internalID: 3182968516437866283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0008
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 1093
+        width: 188
+        height: 219
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.5045662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d13ba98efbcc75ca7dabeb97a06f71cb
+      internalID: 3278641244434128140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0009
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1092
+        width: 183
+        height: 220
+      alignment: 9
+      pivot: {x: 0.4863386, y: 0.5022727}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d6695257d5b399ea90cc35ef8260fc1
+      internalID: 1470107264852776265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0010
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 1093
+        width: 183
+        height: 219
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5045662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73a50eb3a29d4761b32caf3be7f95b2
+      internalID: 278351951663853248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0011
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 1094
+        width: 186
+        height: 218
+      alignment: 9
+      pivot: {x: 0.4946238, y: 0.5068807}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6afddeb403d941d0c12cceae4117f9fc
+      internalID: 2032659035742819192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0012
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 872
+        width: 186
+        height: 216
+      alignment: 9
+      pivot: {x: 0.4946236, y: 0.5115741}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c324dc3f1f09895ae09b711d464dc16b
+      internalID: 90560179148560931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0013
+      rect:
+        serializedVersion: 2
+        x: 836
+        y: 873
+        width: 188
+        height: 215
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5139535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3b964a407b48eb674233f9ef915a81
+      internalID: 2989881928031421231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0014
+      rect:
+        serializedVersion: 2
+        x: 1440
+        y: 874
+        width: 188
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5163551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709397be25d1b62d4c8b10b47d17e668
+      internalID: 3292613014328949903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0015
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 651
+        width: 188
+        height: 213
+      alignment: 9
+      pivot: {x: 0.4999998, y: 0.5187793}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d659fb1dd4a925d674f8f8db1ad20322
+      internalID: 3820042214215548607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0016
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 653
+        width: 188
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.5236966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db0aebe004716fb296f8e91d1bef28
+      internalID: 1081405163754581428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0017
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 218
+        width: 183
+        height: 210
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5261905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32afe9fa8941b58ac47c3d88cc14db2
+      internalID: 1394172405880024892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0018
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 3
+        width: 183
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5287081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8189060d1c1b27138665b6f35ed8b5af
+      internalID: 1879108986738707553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0029
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 3
+        width: 188
+        height: 209
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5287081}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d900f8cdb5aeada43e67e2e35508be96
+      internalID: 1022629431990236810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0030
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 218
+        width: 188
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5261905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53109a01b6f04caa3f4b0306ed3124a8
+      internalID: 4013509983254634809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0031
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 653
+        width: 188
+        height: 211
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.5236966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87971ef6496d521e9af7b260b30a21ec
+      internalID: 2847328003755413386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0032
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 652
+        width: 188
+        height: 212
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.5212265}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06383103eec598434e0a4460f42506f9
+      internalID: 514495790811041714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0033
+      rect:
+        serializedVersion: 2
+        x: 1632
+        y: 874
+        width: 183
+        height: 214
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5163551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f098b470f79eba2001c528860213033c
+      internalID: 2832573189593131987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0034
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 874
+        width: 183
+        height: 214
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5163551}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de74d93da4cf9676595bbec51a7ccedc
+      internalID: 711984701804433838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0035
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 873
+        width: 186
+        height: 215
+      alignment: 9
+      pivot: {x: 0.4946237, y: 0.5139535}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361a6d30332387f72ec1d4b69b9c021f
+      internalID: 1114023945407399128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0036
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 872
+        width: 186
+        height: 216
+      alignment: 9
+      pivot: {x: 0.4946236, y: 0.5115741}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799c64993b3f18f3b31fc8b00b3a050a
+      internalID: 912230009202081241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0037
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 871
+        width: 188
+        height: 217
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5092166}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3e1dfcdb47e597f098704adc4e3e8d5
+      internalID: 1662886096047938515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0038
+      rect:
+        serializedVersion: 2
+        x: 1124
+        y: 1094
+        width: 188
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5068807}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7fec92849a18437df35f85fb355cf5
+      internalID: 1027137932161104813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0039
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 1093
+        width: 188
+        height: 219
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5045662}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6be143fdd8106e202a451543e7c890
+      internalID: 3615164209097619358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0040
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1094
+        width: 188
+        height: 218
+      alignment: 9
+      pivot: {x: 0.5000001, y: 0.5068808}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42adcf836f22aec64224524e665b0375
+      internalID: 1189827842174578422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0041
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 1092
+        width: 183
+        height: 220
+      alignment: 9
+      pivot: {x: 0.4863386, y: 0.5022727}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64506d64a782901ff15032a7c67f0a5b
+      internalID: 910472333292761510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0042
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 1319
+        width: 183
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4863388, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31cb53f8a5e980bce879afa821a7b7f1
+      internalID: 4153467979370144942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0043
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 1319
+        width: 186
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4946238, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eea199588e25a5c30401d15afc50491
+      internalID: 1362518614856741429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0044
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 1319
+        width: 186
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4946237, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84855bcbcc7f58b1b5e9aa81149bef50
+      internalID: 4218250559317261753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0045
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1551
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3276ef7c359b155ca79f16c2fc75f558
+      internalID: 2218010980976280757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0046
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1319
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdeb20d44071c2a6421aed58b7843a9b
+      internalID: 3106012167469323960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0047
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 1319
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0ac7b4ce442cbb3603de3e948ee7dc0
+      internalID: 4211614011122983298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Dead__ghost0048
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1319
+        width: 188
+        height: 221
+      alignment: 9
+      pivot: {x: 0.4999999, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea564416b1e7f123f806dca4ec2f6466
+      internalID: 992081877129998498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0005
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 178
+        height: 211
+      alignment: 9
+      pivot: {x: 2.1123593, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254cd713a61f8a02528f41a1e1d87e30
+      internalID: 3679468001452455068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 178
+        height: 211
+      alignment: 9
+      pivot: {x: 2.1123593, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e1f60f82ba552b8b08298c4b6a82e3
+      internalID: 668468742836563531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 178
+        height: 211
+      alignment: 9
+      pivot: {x: 2.1123593, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb3dba33c609a55a1729c4cb7f875ea
+      internalID: 1075282584534449654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0012
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 218
+        width: 170
+        height: 210
+      alignment: 9
+      pivot: {x: 2.0470588, y: 0.6857143}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e55ad62d457db5fe9df412058cb53bf
+      internalID: 4591107900928296201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0014
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 3
+        width: 270
+        height: 209
+      alignment: 9
+      pivot: {x: 1.4148148, y: 0.6507177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0432e86c260b6a5ec71d3a9a8de73be4
+      internalID: 2406444958299317296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0020
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 219
+        width: 322
+        height: 209
+      alignment: 9
+      pivot: {x: 1.1863354, y: 0.645933}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47220855a72bb69e14bae01fc3e4ceb7
+      internalID: 2209684476935053613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0021
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1320
+        width: 313
+        height: 220
+      alignment: 9
+      pivot: {x: 1.2204473, y: 0.6136364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b5421d70b1d826e3322008a648e9cd9
+      internalID: 828966075038203105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0022
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1320
+        width: 313
+        height: 220
+      alignment: 9
+      pivot: {x: 1.2204473, y: 0.6136364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002cb739dd23ac9db78e4ae2321b9238
+      internalID: 3596901630097793571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0023
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1320
+        width: 313
+        height: 220
+      alignment: 9
+      pivot: {x: 1.2204473, y: 0.6136364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4dc2119b8681fa4a7a318f61bc21065
+      internalID: 1416069239047705654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0024
+      rect:
+        serializedVersion: 2
+        x: 1720
+        y: 1320
+        width: 313
+        height: 220
+      alignment: 9
+      pivot: {x: 1.2204473, y: 0.6136364}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12904d919d887898b4a22fe78ea79f7a
+      internalID: 3897974461434114983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0025
+      rect:
+        serializedVersion: 2
+        x: 668
+        y: 1549
+        width: 342
+        height: 223
+      alignment: 9
+      pivot: {x: 1.1052632, y: 0.6053812}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 399b1aad189357dfad27ac32601e69be
+      internalID: 1962247924446202943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0026
+      rect:
+        serializedVersion: 2
+        x: 1108
+        y: 219
+        width: 339
+        height: 209
+      alignment: 9
+      pivot: {x: 1.1150444, y: 0.6507177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dc20eed24db2cd19ebffd21a2255246
+      internalID: 2742274762301079690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0034
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 653
+        width: 285
+        height: 211
+      alignment: 9
+      pivot: {x: 1.3263159, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d468364f729566066649082fd671b0c
+      internalID: 3664274684110012609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0035
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 653
+        width: 285
+        height: 211
+      alignment: 9
+      pivot: {x: 1.3263159, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f9fca58d0dbe3f46004ad900e4b663
+      internalID: 808469067170892390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0036
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 653
+        width: 285
+        height: 211
+      alignment: 9
+      pivot: {x: 1.3263159, y: 0.6398104}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928786e38a6b80907f028b1f6859813a
+      internalID: 58975281510353394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0044
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 1548
+        width: 261
+        height: 224
+      alignment: 9
+      pivot: {x: 1.4636016, y: 0.6026786}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed80ed0123971ae8da0c4697b8aefd9
+      internalID: 2143297778443198370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0045
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 651
+        width: 212
+        height: 213
+      alignment: 9
+      pivot: {x: 1.783019, y: 0.6619718}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56eccecc5e917fd293ed8e2408d53e6d
+      internalID: 3369121364663845966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0046
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 218
+        width: 186
+        height: 210
+      alignment: 9
+      pivot: {x: 2.032258, y: 0.6571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26f4a6a41e28395b8727c6eea9db34ec
+      internalID: 4104616905174955075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0010
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 871
+        width: 211
+        height: 217
+      alignment: 9
+      pivot: {x: 0.3507109, y: 0.6359447}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5690b2bb91a4d268c6528cb729c3a01
+      internalID: 85318417351803558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0027
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 434
+        width: 355
+        height: 210
+      alignment: 9
+      pivot: {x: -0.0253521, y: 0.6571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53c1ff89b7c991c89a064a1aab8e3fdc
+      internalID: 896151528040197141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0029
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 434
+        width: 355
+        height: 210
+      alignment: 9
+      pivot: {x: -0.0253521, y: 0.6571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6ad02b3ed32017031f47f20b303a1b3
+      internalID: 703503225651722567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0031
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 434
+        width: 355
+        height: 210
+      alignment: 9
+      pivot: {x: -0.0253521, y: 0.6571429}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 587db0824fdffb8e907de11c5ae59de0
+      internalID: 4070003715080280480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0013
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73e464983c642889d53cfddd3d9ae7b
+      internalID: 4020457646049950689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0014
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec69d03e692b13e961b860c4e9562283
+      internalID: 589785207263909916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0015
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f546cac6b66ca5eb96833bfe687099ab
+      internalID: 4397091636634742910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0023
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ada08e14013601a1c061a585a14b4eb
+      internalID: 1149226073015151244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0024
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504a8ef848186ea28ba07ec0fb7895ac
+      internalID: 1068385653077912381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0025
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: 0.8701299, y: 0.7057418}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3271ee942b285b44615576906f445748
+      internalID: 97382560006331554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0032
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1780
+        width: 276
+        height: 228
+      alignment: 9
+      pivot: {x: 0.4891304, y: 0.6425439}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841a93413c805f966e8cf9ef4dc81346
+      internalID: 3911048188441746426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0010
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 650
+        width: 142
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5211267, y: 0.6915888}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6510a93ecd5748f2496c4f9d75f08df5
+      internalID: 712073999333966330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 650
+        width: 142
+        height: 214
+      alignment: 9
+      pivot: {x: 0.5211267, y: 0.6915888}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b36aff9eb0b0618aca311b2480ed6e
+      internalID: 1184634280814147903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0008
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 218
+        width: 176
+        height: 210
+      alignment: 9
+      pivot: {x: 1.2784091, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f7d1b98f33dea12e812f6f64b5a140
+      internalID: 3659716335278517648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0009
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 218
+        width: 176
+        height: 210
+      alignment: 9
+      pivot: {x: 1.2784091, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a02a9c42c7cf9ec7635bc9b9fd845d
+      internalID: 4608673875468728026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0010
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 218
+        width: 176
+        height: 210
+      alignment: 9
+      pivot: {x: 1.2784091, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711477a1dc2b350c75a6196af87e8451
+      internalID: 678743705360907600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0011
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 653
+        width: 459
+        height: 211
+      alignment: 9
+      pivot: {x: 0.4901961, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f8651b6726eeb3a6073d89e40777c04
+      internalID: 840128337729270296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0012
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 360a3a769783ef01a9c6db1696040e91
+      internalID: 1783448953963635205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0013
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82687627eda28443dc73badede9838dd
+      internalID: 2440559967130346427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0014
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b67ba0404d0689794101538571137f46
+      internalID: 1119442731378800643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0015
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d40531f723bd31c3a88a4283aff3f54
+      internalID: 2026430142748847400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0016
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a33580407b75e978620717efb74de11
+      internalID: 2278994449396940250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0017
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbba3261a199de449a561c301de2929
+      internalID: 3198294697724839490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0018
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b3f59301d7a637b0434dfba1b2dca4
+      internalID: 1289258038543333637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0019
+      rect:
+        serializedVersion: 2
+        x: 368
+        y: 434
+        width: 407
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5528256, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd6a8225f88b87b19f6a9047935a14b2
+      internalID: 677691475694454839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0020
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 434
+        width: 388
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5798969, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c61e8f77f022431c2dd38ecc1f65e6f1
+      internalID: 1188133773668177567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0021
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 434
+        width: 388
+        height: 210
+      alignment: 9
+      pivot: {x: 0.5798969, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ec5a091143ccca0c23a060b355e597b
+      internalID: 322929041099230269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0022
+      rect:
+        serializedVersion: 2
+        x: 1532
+        y: 434
+        width: 243
+        height: 210
+      alignment: 9
+      pivot: {x: 0.9259259, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f88947d92d1825d773dfdaf15dde1de
+      internalID: 3341325523139418693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0023
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 218
+        width: 176
+        height: 210
+      alignment: 9
+      pivot: {x: 1.2784091, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11df57a65cf37162af3e23b4ab9ae9dd
+      internalID: 3776409857445513829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0024
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 433
+        width: 177
+        height: 211
+      alignment: 9
+      pivot: {x: 1.2711865, y: 0.5047393}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9f16b0beaa5c9664ca41aab407e0246
+      internalID: 3506616150216340645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_imposter0025
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 218
+        width: 176
+        height: 210
+      alignment: 9
+      pivot: {x: 1.2784091, y: 0.502381}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3463feca37d9cf2d57616dc83ac2981
+      internalID: 3940630223516827738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0011
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 653
+        width: 180
+        height: 211
+      alignment: 9
+      pivot: {x: -0.2555556, y: 0.4004739}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4befa35aed443c10cf3a5f9db191606
+      internalID: 464348632633495916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0016
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: -0.1038961, y: 0.4521531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 884502a22ebe5541add110e26716cbf6
+      internalID: 608280602721975679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0017
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: -0.1038961, y: 0.4521531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cad75ca65abffffb994a39c4e793893
+      internalID: 2993928650731744042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0018
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: -0.1038961, y: 0.4521531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecad7424217ec6c27d4cf4f6e31353f
+      internalID: 4103893396978524533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0019
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: -0.1038961, y: 0.4521531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d8d4339e1956b419f67bb78fa083f29
+      internalID: 4596383757080038748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0020
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 3
+        width: 154
+        height: 209
+      alignment: 9
+      pivot: {x: -0.1038961, y: 0.4521531}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f9a3e387e94afdfa13d399c4dfeedd
+      internalID: 2020714418156388946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_imp0004
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 3
+        width: 283
+        height: 209
+      alignment: 9
+      pivot: {x: 1.8657242, y: 0.5837321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8bc897aaf7cd9418408060e139cb03
+      internalID: 2312212868420146376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_imp0005
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 3
+        width: 283
+        height: 209
+      alignment: 9
+      pivot: {x: 1.8657242, y: 0.5837321}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27a7476c98a7d78dc5ee3493e9b4985
+      internalID: 3741757615064078372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_imp0006
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 318
+        height: 209
+      alignment: 9
+      pivot: {x: 1.68239, y: 0.6076555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1393b285e90e13dc249c15a1cd5eb5de
+      internalID: 1448393065479200373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_imp0007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 318
+        height: 209
+      alignment: 9
+      pivot: {x: 1.68239, y: 0.6076555}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56e34ecd0a7a6845013bb0b1edf42084
+      internalID: 705847459533087979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0014
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1779
+        width: 898
+        height: 229
+      alignment: 9
+      pivot: {x: 0.3819599, y: 0.5196506}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 778e5b2bb3447855acad939f993b9ca9
+      internalID: 674273264486566924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0004
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 871
+        width: 230
+        height: 217
+      alignment: 9
+      pivot: {x: 0.4913044, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54223301c021c41854e1f5236cfa793
+      internalID: 3766441159377251578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0005
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1779
+        width: 244
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4999998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e814e1783e6c70661f639458820ce8
+      internalID: 4043934156109462534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0006
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 1779
+        width: 244
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4999998}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a215a61407fb85ab69f88eba7dd33d6
+      internalID: 1480721279412004534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0009
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1550
+        width: 254
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5022523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05de54d9eba29466f7d961c63533b872
+      internalID: 4001856562095616883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0010
+      rect:
+        serializedVersion: 2
+        x: 1016
+        y: 1550
+        width: 254
+        height: 222
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5022523}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8999f4c399a27fb32881443cf72cc9a
+      internalID: 1934844023075397397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1545
+        width: 220
+        height: 227
+      alignment: 9
+      pivot: {x: 0.4272727, y: 0.5044053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ce2650718886f62bbbef283e5b7e93b
+      internalID: 2041313678855841008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0012
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1545
+        width: 220
+        height: 227
+      alignment: 9
+      pivot: {x: 0.4272727, y: 0.5044053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b265b0f61b1e891abec51a046fe02d
+      internalID: 3837926507769530850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1545
+        width: 220
+        height: 227
+      alignment: 9
+      pivot: {x: 0.4272727, y: 0.5044053}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a635c7f26db4191d002752dd7132c294
+      internalID: 872327942153956311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0011
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1781
+        width: 235
+        height: 227
+      alignment: 9
+      pivot: {x: 0.4382979, y: 0.7026432}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e3730b5ef353aa8a3edb35770618ae2
+      internalID: 592448113389318597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0001
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1093
+        width: 171
+        height: 219
+      alignment: 9
+      pivot: {x: 0.4736844, y: 0.4657534}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85727c1beaa1560ffc2a9836d821db4
+      internalID: 1409643968897866184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0002
+      rect:
+        serializedVersion: 2
+        x: 492
+        y: 1548
+        width: 171
+        height: 224
+      alignment: 9
+      pivot: {x: 0.4736842, y: 0.4553571}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73cf021d0bf7eb32001f4368855da81c
+      internalID: 3662031274170548082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0003
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 1094
+        width: 170
+        height: 218
+      alignment: 9
+      pivot: {x: 0.4705882, y: 0.4678899}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1935d6714e7a5bd25e3db88354dfeec
+      internalID: 1826476810249979455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0004
+      rect:
+        serializedVersion: 2
+        x: 1268
+        y: 3
+        width: 170
+        height: 209
+      alignment: 9
+      pivot: {x: 0.4705882, y: 0.4976076}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3fd879686f720c4d049d3cb71065fef
+      internalID: 889830388994052810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0009
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 1779
+        width: 159
+        height: 229
+      alignment: 9
+      pivot: {x: 0.5031448, y: 0.4541486}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e553c044a105607e09de89637e1dff
+      internalID: 602894692378892501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ViperKillAnim__killviper_0007
+      rect:
+        serializedVersion: 2
+        x: 1780
+        y: 434
+        width: 236
+        height: 210
+      alignment: 9
+      pivot: {x: 0.9830508, y: 0.497619}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1971d1eb6d795c3ebc6fd46fa23fdea3
+      internalID: 3148622772771350716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ViperKillAnim__killviper_0026
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 874
+        width: 216
+        height: 214
+      alignment: 9
+      pivot: {x: 1.0185186, y: 0.4929906}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e740bd890ccccd6cf583f201dc333a70
+      internalID: 2373885927376834297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Dead__ghost0001: 3603268014575909444
+      Dead__ghost0002: 3056237338153675460
+      Dead__ghost0003: 958342037232386652
+      Dead__ghost0004: 704922839327954561
+      Dead__ghost0005: 901871001008846705
+      Dead__ghost0006: 577977328875561282
+      Dead__ghost0007: 3182968516437866283
+      Dead__ghost0008: 3278641244434128140
+      Dead__ghost0009: 1470107264852776265
+      Dead__ghost0010: 278351951663853248
+      Dead__ghost0011: 2032659035742819192
+      Dead__ghost0012: 90560179148560931
+      Dead__ghost0013: 2989881928031421231
+      Dead__ghost0014: 3292613014328949903
+      Dead__ghost0015: 3820042214215548607
+      Dead__ghost0016: 1081405163754581428
+      Dead__ghost0017: 1394172405880024892
+      Dead__ghost0018: 1879108986738707553
+      Dead__ghost0029: 1022629431990236810
+      Dead__ghost0030: 4013509983254634809
+      Dead__ghost0031: 2847328003755413386
+      Dead__ghost0032: 514495790811041714
+      Dead__ghost0033: 2832573189593131987
+      Dead__ghost0034: 711984701804433838
+      Dead__ghost0035: 1114023945407399128
+      Dead__ghost0036: 912230009202081241
+      Dead__ghost0037: 1662886096047938515
+      Dead__ghost0038: 1027137932161104813
+      Dead__ghost0039: 3615164209097619358
+      Dead__ghost0040: 1189827842174578422
+      Dead__ghost0041: 910472333292761510
+      Dead__ghost0042: 4153467979370144942
+      Dead__ghost0043: 1362518614856741429
+      Dead__ghost0044: 4218250559317261753
+      Dead__ghost0045: 2218010980976280757
+      Dead__ghost0046: 3106012167469323960
+      Dead__ghost0047: 4211614011122983298
+      Dead__ghost0048: 992081877129998498
+      KillAnimations1__killGun_imposter0005: 3679468001452455068
+      KillAnimations1__killGun_imposter0006: 668468742836563531
+      KillAnimations1__killGun_imposter0007: 1075282584534449654
+      KillAnimations1__killGun_imposter0012: 4591107900928296201
+      KillAnimations1__killGun_imposter0014: 2406444958299317296
+      KillAnimations1__killGun_imposter0020: 2209684476935053613
+      KillAnimations1__killGun_imposter0021: 828966075038203105
+      KillAnimations1__killGun_imposter0022: 3596901630097793571
+      KillAnimations1__killGun_imposter0023: 1416069239047705654
+      KillAnimations1__killGun_imposter0024: 3897974461434114983
+      KillAnimations1__killGun_imposter0025: 1962247924446202943
+      KillAnimations1__killGun_imposter0026: 2742274762301079690
+      KillAnimations1__killGun_imposter0034: 3664274684110012609
+      KillAnimations1__killGun_imposter0035: 808469067170892390
+      KillAnimations1__killGun_imposter0036: 58975281510353394
+      KillAnimations1__killGun_imposter0044: 2143297778443198370
+      KillAnimations1__killGun_imposter0045: 3369121364663845966
+      KillAnimations1__killGun_imposter0046: 4104616905174955075
+      KillAnimations1__killGun_victim0010: 85318417351803558
+      KillAnimations1__killGun_victim0027: 896151528040197141
+      KillAnimations1__killGun_victim0029: 703503225651722567
+      KillAnimations1__killGun_victim0031: 4070003715080280480
+      KillAnimations1__killstab_victim0013: 4020457646049950689
+      KillAnimations1__killstab_victim0014: 589785207263909916
+      KillAnimations1__killstab_victim0015: 4397091636634742910
+      KillAnimations1__killstab_victim0023: 1149226073015151244
+      KillAnimations1__killstab_victim0024: 1068385653077912381
+      KillAnimations1__killstab_victim0025: 97382560006331554
+      KillAnimations1__killstab_victim0032: 3911048188441746426
+      KillAnimations2__killNeck_victim0010: 712073999333966330
+      KillAnimations2__killNeck_victim0011: 1184634280814147903
+      KillAnimations2__killalien_imposter0008: 3659716335278517648
+      KillAnimations2__killalien_imposter0009: 4608673875468728026
+      KillAnimations2__killalien_imposter0010: 678743705360907600
+      KillAnimations2__killalien_imposter0011: 840128337729270296
+      KillAnimations2__killalien_imposter0012: 1783448953963635205
+      KillAnimations2__killalien_imposter0013: 2440559967130346427
+      KillAnimations2__killalien_imposter0014: 1119442731378800643
+      KillAnimations2__killalien_imposter0015: 2026430142748847400
+      KillAnimations2__killalien_imposter0016: 2278994449396940250
+      KillAnimations2__killalien_imposter0017: 3198294697724839490
+      KillAnimations2__killalien_imposter0018: 1289258038543333637
+      KillAnimations2__killalien_imposter0019: 677691475694454839
+      KillAnimations2__killalien_imposter0020: 1188133773668177567
+      KillAnimations2__killalien_imposter0021: 322929041099230269
+      KillAnimations2__killalien_imposter0022: 3341325523139418693
+      KillAnimations2__killalien_imposter0023: 3776409857445513829
+      KillAnimations2__killalien_imposter0024: 3506616150216340645
+      KillAnimations2__killalien_imposter0025: 3940630223516827738
+      KillAnimations2__killalien_victim0011: 464348632633495916
+      KillAnimations2__killalien_victim0016: 608280602721975679
+      KillAnimations2__killalien_victim0017: 2993928650731744042
+      KillAnimations2__killalien_victim0018: 4103893396978524533
+      KillAnimations2__killalien_victim0019: 4596383757080038748
+      KillAnimations2__killalien_victim0020: 2020714418156388946
+      KillAnimations3__killRHM_imp0004: 2312212868420146376
+      KillAnimations3__killRHM_imp0005: 3741757615064078372
+      KillAnimations3__killRHM_imp0006: 1448393065479200373
+      KillAnimations3__killRHM_imp0007: 705847459533087979
+      KillAnimations3__killRHM_impskin0014: 674273264486566924
+      PhantomVanishAnim__Phantom_vanish_poof0004: 3766441159377251578
+      PhantomVanishAnim__Phantom_vanish_poof0005: 4043934156109462534
+      PhantomVanishAnim__Phantom_vanish_poof0006: 1480721279412004534
+      PhantomVanishAnim__Phantom_vanish_poof0009: 4001856562095616883
+      PhantomVanishAnim__Phantom_vanish_poof0010: 1934844023075397397
+      PhantomVanishAnim__Phantom_vanish_poof0011: 2041313678855841008
+      PhantomVanishAnim__Phantom_vanish_poof0012: 3837926507769530850
+      PhantomVanishAnim__Phantom_vanish_poof0013: 872327942153956311
+      PlayerAnimations__Climbup0011: 592448113389318597
+      PlayerAnimations__Walk0001: 1409643968897866184
+      PlayerAnimations__Walk0002: 3662031274170548082
+      PlayerAnimations__Walk0003: 1826476810249979455
+      PlayerAnimations__Walk0004: 889830388994052810
+      PlayerAnimations__Walk0009: 602894692378892501
+      ViperKillAnim__killviper_0007: 3148622772771350716
+      ViperKillAnim__killviper_0026: 2373885927376834297
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

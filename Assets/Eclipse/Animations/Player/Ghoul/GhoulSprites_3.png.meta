@@ -1,0 +1,2239 @@
+fileFormatVersion: 2
+guid: 2d110f05a8f1dbb4d88db7872b37470e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0011
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 127
+        width: 281
+        height: 121
+      alignment: 9
+      pivot: {x: 0.113879, y: 1.1818181}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a83c7a33c146b8767ad71d8118ca18c
+      internalID: 7275648293976658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0022
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 251
+        height: 142
+      alignment: 9
+      pivot: {x: -0.0478088, y: 1.0352112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82a83f28ceec485f5f1dadf6b7cf6595
+      internalID: 2336436166641122506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0023
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 106
+        width: 251
+        height: 142
+      alignment: 9
+      pivot: {x: -0.0478088, y: 1.0352112}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2743af8b55f3e45b0c2aefe985f483c9
+      internalID: 3085949923649138234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0032
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 8
+        width: 257
+        height: 92
+      alignment: 9
+      pivot: {x: 0.1284047, y: 1.619565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecde835a26355d07488a5340f6d0ba6f
+      internalID: 1135490613342153544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0033
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 8
+        width: 257
+        height: 92
+      alignment: 9
+      pivot: {x: 0.1284047, y: 1.619565}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c69e8a930f418a7d43c879611dbfd0c
+      internalID: 2109589611909570303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0034
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 242
+        height: 97
+      alignment: 9
+      pivot: {x: 0.107438, y: 1.5360824}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe21742e667a87169c9bd9c1cb3167f1
+      internalID: 296747513682593414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0035
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2117d8e63f6487bb7ecb1115ad916b
+      internalID: 1186970428459764182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0036
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bea4e20530939f1f5bb50497c48abe58
+      internalID: 787758557104117380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0037
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca589057942a23ed94a529427a9378f5
+      internalID: 3082827532772754052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0038
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b3964a4e9b768c48471b1c13b7fa7d
+      internalID: 3487394984440636894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0039
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd051f8420a9c4e2ef1a0248852a72df
+      internalID: 921633844653999531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0040
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5b63612c44eee0d863611169f529324
+      internalID: 1548990274194011851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0041
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 178b7e356bec29b06fcca8e61e1de6b6
+      internalID: 3725448191476719716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0042
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009062bc5a4be5a02d1f318622091480
+      internalID: 4362415351740466703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0043
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a15c3b2142c8b7be35e60caab80d44
+      internalID: 2969914817335144445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0044
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39f12bad5a6f24d102eeb9b65de27222
+      internalID: 2521155510399403372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0045
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d7c8ab3543c8722c92bc1075e5dafdb
+      internalID: 3458549468146474442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0046
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53f93b3eb912151530d9aac146b6edd3
+      internalID: 446316912395496751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0047
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492eac30047a146e192b70ae3245052d
+      internalID: 3344434498389904272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killNeck_victim0048
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 142
+        width: 230
+        height: 106
+      alignment: 9
+      pivot: {x: 0.0782609, y: 1.4150943}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07b9138bfb8b9f95ea20c08e06994375
+      internalID: 1348819622727314719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0025
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4093023, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f9dc588b2661c12bad35228a56ce86
+      internalID: 2469064404658716926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0026
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4093023, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7c989439d7008251c52e6a0cb64f1b
+      internalID: 4102053777812785071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0027
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 106
+        width: 228
+        height: 142
+      alignment: 9
+      pivot: {x: 0.4342105, y: 0.8133803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708f60757bdc4859a90b9ad96938aadb
+      internalID: 2620788771884610049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0028
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 106
+        width: 228
+        height: 142
+      alignment: 9
+      pivot: {x: 0.4342105, y: 0.8133803}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8215e333b7ef5664bf2a6866fbe3cff
+      internalID: 1926232389063374356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0029
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146a6d47cf5d89d6fe3481296be02284
+      internalID: 1275324650019283819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0030
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b656b063fb70ad320aef84b09d70eb50
+      internalID: 1664918466236112854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0031
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72ccc9cfc8b3b978d8d99e04165be2e
+      internalID: 4010203985136883073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0032
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf35ecffc18d740fd69cd787583d466
+      internalID: 4196857162875639127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0033
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e99c7a50c2633d17932fc73b6313d28
+      internalID: 1517945150517536054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0034
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740f0457044c8750e207bbd32c714827
+      internalID: 4276785858344605482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0035
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29c4410472f694b91b739322f2a5bd21
+      internalID: 4133303913232210707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0036
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d373eafc2dac916e6ad6ff444fece5bc
+      internalID: 1867850981287995186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0037
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77ff154b1698d46d7c9ff0c48a3917a9
+      internalID: 667073006695031895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0038
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3d8b7e4476912161a0f2a4f4065ef5
+      internalID: 3860322414965342612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0039
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55cf3b5a98de0dcc96eacf1c6d377364
+      internalID: 176534703582399549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0040
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48f75680738e028dc7e47e7c3c0c0fd5
+      internalID: 25236238000218073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0041
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c3874bb57117d5c0bb7fcc60788ea2c
+      internalID: 3111008416927599783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0042
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3533eeb201cf8426f54652142de255a0
+      internalID: 2135883761504453654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0043
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf0bd1b95ab890e02e0595b3779a23f
+      internalID: 4290732701502712505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0044
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9641460e1baebbabba148c45aff3226
+      internalID: 3670044758648959504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0045
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d7b852f29f465ee4067162f89e81503
+      internalID: 4354663035259093280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0046
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9d9147f9f80ad68cd0f407b6aba2aa
+      internalID: 1776424251380016147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0047
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5222bd96bae1d5b940c53e85ba6fd123
+      internalID: 3316003551886659648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations2__killalien_victim0048
+      rect:
+        serializedVersion: 2
+        x: 708
+        y: 109
+        width: 215
+        height: 139
+      alignment: 9
+      pivot: {x: 0.4465116, y: 0.8453237}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c58459e5d4fb5c593b415406c9a1e8b8
+      internalID: 812243521892810962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MeetingHud__beforeVoting_deadBody
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 136
+        width: 212
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c36e13a8f2e1329c0684754a8ddf8a1
+      internalID: 548419738064165358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0001
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 132
+        width: 120
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5301724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec3ae581c9a0ec85e9fad8c62445a549
+      internalID: 3483681266098571276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0002
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 132
+        width: 120
+        height: 116
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5301724}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff4abe2e2f3b8281869f2e1e0de76e53
+      internalID: 2160298460280252549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Vent0007
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 116
+        width: 156
+        height: 132
+      alignment: 9
+      pivot: {x: 0.5384616, y: 1.3863636}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84778882df98e600e80266c512f5ea2
+      internalID: 164015063662141268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0088
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 189
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f5ef2eef1a5c19f59840b73c61fb90f
+      internalID: 722843549207359469
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0089
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 125
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf04070159c638ac965b23e15ac49516
+      internalID: 722771257958259452
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0090
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 77
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfa0e7896209e2a98db25293ef373a5
+      internalID: 2703266179585539428
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0091
+      rect:
+        serializedVersion: 2
+        x: 1768
+        y: 77
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 767a06ad05cf61b36d7f3d226c970929
+      internalID: 4041033057547848000
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0092
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 77
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ca5c206ba3a90f812b46242c924be7
+      internalID: 4412983752798942760
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0130
+      rect:
+        serializedVersion: 2
+        x: 1820
+        y: 77
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 183322762e145f04b6e177eeac096bc4
+      internalID: 1146588642781813191
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0093
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 77
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1c46e7e2ec17744edeb0f530e677ea
+      internalID: 1113923525382531710
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0094
+      rect:
+        serializedVersion: 2
+        x: 1500
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c66726b7d9e9dcf50f0287900bea50c4
+      internalID: 228979732996608401
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0095
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3df397846bf1a92f91e2e20f50d79aea
+      internalID: 224137557108127828
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0096
+      rect:
+        serializedVersion: 2
+        x: 1604
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49305609a234b4c52c00d69b6cddff6
+      internalID: 1953558648890990025
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0097
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83b0973be8c73bc71228879364d6d815
+      internalID: 3193908770122633298
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0098
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6413f9836b6efd9c08ed300aada169
+      internalID: 820967644958499314
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0099
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dd8344ed5f332e0449586f62606eb1e
+      internalID: 2842688127828030870
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0100
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c02f34ab0e2601b9d62e53c67b0e74
+      internalID: 4555015047274480732
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0101
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ddb50f96ac3f800b8f0546372955cd8
+      internalID: 2842014929146748687
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0102
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c8d20067c7aec9739b87b3e4c83ad8
+      internalID: 1495851537355354624
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0103
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16ec8a98a1d8e4532526425be37c8fb
+      internalID: 2532547939340153489
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0104
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0447df3b8d4561dce6775d4066d7b3
+      internalID: 3481392603400078928
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0105
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b43c128a971e3a9534f8801c3b962b39
+      internalID: 3855721392005187045
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0106
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7edaa8b20e1f67d11d4f2109570302e0
+      internalID: 1273180887626823592
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0107
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2777d09f031fba2cbbaf872bf1cebdb0
+      internalID: 387308151470864209
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0108
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afe286382a383bca7eaf1d2f34116a8
+      internalID: 4552777830351018865
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0109
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838691b5c11f134d5a9b9a28cafef1c2
+      internalID: 4219973842728511501
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0110
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6562f36ea6bfda15154a979252148965
+      internalID: 4141967215060122925
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0111
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aaecbd47c45b3f21245c7ccd0a2d86c
+      internalID: 520346443113562993
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0112
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68b40ee62c57036bd47fe475a9babdd
+      internalID: 3675512508978479509
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0113
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25c45488d9f8b4fa80b2075eda9cee4
+      internalID: 3108639806846674208
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0114
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91214f0866b8ab6cb16e72c2f8e9ff4
+      internalID: 715879427606252747
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0115
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7196fb941c68891ec1f6de1a636d512
+      internalID: 1374683963131997557
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0116
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a71db403046a1bc8fdca24acbc7be39
+      internalID: 2971855604657935524
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0117
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 410814498b04cade9772d6eea4db393d
+      internalID: 8981752535750720
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0118
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48678ffe44f3bb1a513661e60c280465
+      internalID: 1236266050361965076
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0119
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d15d51ac5eb307bb15702f5644ec7e
+      internalID: 1141060632213438772
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0120
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e29415566e02024ab2d127f91883095e
+      internalID: 4482778084319194124
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0121
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f969221fda565094dabac76206e31bc
+      internalID: 811491450327773637
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0122
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83befbf78ff8616e1faab2986c928b99
+      internalID: 1835514425865111257
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0123
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf8eeef111b52a1b147ddf1a92c1e74
+      internalID: 363159818446499227
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0124
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 73
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd80488179ed3df9ca5e7307c302fb2
+      internalID: 4177374850798253414
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0125
+      rect:
+        serializedVersion: 2
+        x: 1376
+        y: 69
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21dd8cdcd49869e493ac08453fa88bd2
+      internalID: 2808913234842055675
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0126
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 69
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d7983bb91d261647461d0c2de987b09
+      internalID: 3683705066873614928
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0127
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8346ef9f1206505d07afa09678ad8def
+      internalID: 1933175607167701600
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0128
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65ea815e11d2173f72b98bcbdfd399b
+      internalID: 4252425789102727012
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0129
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24bb5fd2b4c59437337e4400d314658c
+      internalID: 2926403179763089942
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0131
+      rect:
+        serializedVersion: 2
+        x: 1244
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4aa4c8f728474b63d98f81276e72cf6
+      internalID: 3288210489639344478
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0132
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a76b89a28ad6d0d275a2dfc196d42939
+      internalID: 788532459778203031
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0133
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9fa1e23af588037d1f3c875a21c93cc
+      internalID: 3557602582126505814
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0134
+      rect:
+        serializedVersion: 2
+        x: 1976
+        y: 61
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa628804a84a72616d0cc0edfd380a6c
+      internalID: 2959314724176516312
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MedBay__Aminations-scanfront0135
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 53
+        width: 47
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.3898305}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c73f25795097e16c1303d13aaa8d7171
+      internalID: 1295521136650753219
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      KillAnimations1__killGun_victim0011: 7275648293976658
+      KillAnimations1__killGun_victim0022: 2336436166641122506
+      KillAnimations1__killGun_victim0023: 3085949923649138234
+      KillAnimations2__killNeck_victim0032: 1135490613342153544
+      KillAnimations2__killNeck_victim0033: 2109589611909570303
+      KillAnimations2__killNeck_victim0034: 296747513682593414
+      KillAnimations2__killNeck_victim0035: 1186970428459764182
+      KillAnimations2__killNeck_victim0036: 787758557104117380
+      KillAnimations2__killNeck_victim0037: 3082827532772754052
+      KillAnimations2__killNeck_victim0038: 3487394984440636894
+      KillAnimations2__killNeck_victim0039: 921633844653999531
+      KillAnimations2__killNeck_victim0040: 1548990274194011851
+      KillAnimations2__killNeck_victim0041: 3725448191476719716
+      KillAnimations2__killNeck_victim0042: 4362415351740466703
+      KillAnimations2__killNeck_victim0043: 2969914817335144445
+      KillAnimations2__killNeck_victim0044: 2521155510399403372
+      KillAnimations2__killNeck_victim0045: 3458549468146474442
+      KillAnimations2__killNeck_victim0046: 446316912395496751
+      KillAnimations2__killNeck_victim0047: 3344434498389904272
+      KillAnimations2__killNeck_victim0048: 1348819622727314719
+      KillAnimations2__killalien_victim0025: 2469064404658716926
+      KillAnimations2__killalien_victim0026: 4102053777812785071
+      KillAnimations2__killalien_victim0027: 2620788771884610049
+      KillAnimations2__killalien_victim0028: 1926232389063374356
+      KillAnimations2__killalien_victim0029: 1275324650019283819
+      KillAnimations2__killalien_victim0030: 1664918466236112854
+      KillAnimations2__killalien_victim0031: 4010203985136883073
+      KillAnimations2__killalien_victim0032: 4196857162875639127
+      KillAnimations2__killalien_victim0033: 1517945150517536054
+      KillAnimations2__killalien_victim0034: 4276785858344605482
+      KillAnimations2__killalien_victim0035: 4133303913232210707
+      KillAnimations2__killalien_victim0036: 1867850981287995186
+      KillAnimations2__killalien_victim0037: 667073006695031895
+      KillAnimations2__killalien_victim0038: 3860322414965342612
+      KillAnimations2__killalien_victim0039: 176534703582399549
+      KillAnimations2__killalien_victim0040: 25236238000218073
+      KillAnimations2__killalien_victim0041: 3111008416927599783
+      KillAnimations2__killalien_victim0042: 2135883761504453654
+      KillAnimations2__killalien_victim0043: 4290732701502712505
+      KillAnimations2__killalien_victim0044: 3670044758648959504
+      KillAnimations2__killalien_victim0045: 4354663035259093280
+      KillAnimations2__killalien_victim0046: 1776424251380016147
+      KillAnimations2__killalien_victim0047: 3316003551886659648
+      KillAnimations2__killalien_victim0048: 812243521892810962
+      MeetingHud__beforeVoting_deadBody: 548419738064165358
+      PhantomVanishAnim__Phantom_vanish_poof0001: 3483681266098571276
+      PhantomVanishAnim__Phantom_vanish_poof0002: 2160298460280252549
+      PlayerAnimations__Vent0007: 164015063662141268
+      MedBay__Aminations-scanfront0088: 722843549207359469
+      MedBay__Aminations-scanfront0089: 722771257958259452
+      MedBay__Aminations-scanfront0090: 2703266179585539428
+      MedBay__Aminations-scanfront0091: 4041033057547848000
+      MedBay__Aminations-scanfront0092: 4412983752798942760
+      MedBay__Aminations-scanfront0130: 1146588642781813191
+      MedBay__Aminations-scanfront0093: 1113923525382531710
+      MedBay__Aminations-scanfront0094: 228979732996608401
+      MedBay__Aminations-scanfront0095: 224137557108127828
+      MedBay__Aminations-scanfront0096: 1953558648890990025
+      MedBay__Aminations-scanfront0097: 3193908770122633298
+      MedBay__Aminations-scanfront0098: 820967644958499314
+      MedBay__Aminations-scanfront0099: 2842688127828030870
+      MedBay__Aminations-scanfront0100: 4555015047274480732
+      MedBay__Aminations-scanfront0101: 2842014929146748687
+      MedBay__Aminations-scanfront0102: 1495851537355354624
+      MedBay__Aminations-scanfront0103: 2532547939340153489
+      MedBay__Aminations-scanfront0104: 3481392603400078928
+      MedBay__Aminations-scanfront0105: 3855721392005187045
+      MedBay__Aminations-scanfront0106: 1273180887626823592
+      MedBay__Aminations-scanfront0107: 387308151470864209
+      MedBay__Aminations-scanfront0108: 4552777830351018865
+      MedBay__Aminations-scanfront0109: 4219973842728511501
+      MedBay__Aminations-scanfront0110: 4141967215060122925
+      MedBay__Aminations-scanfront0111: 520346443113562993
+      MedBay__Aminations-scanfront0112: 3675512508978479509
+      MedBay__Aminations-scanfront0113: 3108639806846674208
+      MedBay__Aminations-scanfront0114: 715879427606252747
+      MedBay__Aminations-scanfront0115: 1374683963131997557
+      MedBay__Aminations-scanfront0116: 2971855604657935524
+      MedBay__Aminations-scanfront0117: 8981752535750720
+      MedBay__Aminations-scanfront0118: 1236266050361965076
+      MedBay__Aminations-scanfront0119: 1141060632213438772
+      MedBay__Aminations-scanfront0120: 4482778084319194124
+      MedBay__Aminations-scanfront0121: 811491450327773637
+      MedBay__Aminations-scanfront0122: 1835514425865111257
+      MedBay__Aminations-scanfront0123: 363159818446499227
+      MedBay__Aminations-scanfront0124: 4177374850798253414
+      MedBay__Aminations-scanfront0125: 2808913234842055675
+      MedBay__Aminations-scanfront0126: 3683705066873614928
+      MedBay__Aminations-scanfront0127: 1933175607167701600
+      MedBay__Aminations-scanfront0128: 4252425789102727012
+      MedBay__Aminations-scanfront0129: 2926403179763089942
+      MedBay__Aminations-scanfront0131: 3288210489639344478
+      MedBay__Aminations-scanfront0132: 788532459778203031
+      MedBay__Aminations-scanfront0133: 3557602582126505814
+      MedBay__Aminations-scanfront0134: 2959314724176516312
+      MedBay__Aminations-scanfront0135: 1295521136650753219
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

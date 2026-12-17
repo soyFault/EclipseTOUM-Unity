@@ -1,0 +1,457 @@
+fileFormatVersion: 2
+guid: f5c706e25b0846d33dbf36578c0b4877
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0001
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 130
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5192308, y: 0.4736842}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709f73cf32a86e8da2b2ada31ee773df
+      internalID: 2560006706278666755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0002
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 6
+        width: 125
+        height: 90
+      alignment: 9
+      pivot: {x: 0.524, y: 0.4777778}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4a341ac3db8b61cd9f840f64023a03
+      internalID: 1407101143706370407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0003
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 10
+        width: 119
+        height: 86
+      alignment: 9
+      pivot: {x: 0.5252101, y: 0.4767442}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cc6ec5d905cf756daef493f9bea41af
+      internalID: 2739252512241670566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0004
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 12
+        width: 115
+        height: 84
+      alignment: 9
+      pivot: {x: 0.526087, y: 0.4761905}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcb7f1b093731320f7fa4e358bc8bca9
+      internalID: 4268438527412907205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0005
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 15
+        width: 111
+        height: 81
+      alignment: 9
+      pivot: {x: 0.527027, y: 0.4814815}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fbe191b0a3e348d29f9d4b829889e78
+      internalID: 1765927336890886001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0006
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 17
+        width: 109
+        height: 79
+      alignment: 9
+      pivot: {x: 0.5275229, y: 0.4810127}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afa6f7fb1d0daaf1ae2cd9f49113f1b
+      internalID: 1374335174282585325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0007
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 19
+        width: 107
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5280374, y: 0.4805195}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b301282cea4a6e7814aa7478c57bc57c
+      internalID: 1779206085128548533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0008
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 20
+        width: 105
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.4868421}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07492954bd87661b7c3d7ad2998c16f1
+      internalID: 4347456735416459708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0009
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4987ed5f930da6603dc735550dad997
+      internalID: 1378273640808711262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0010
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810315c768c85f8a4135fa5c8be0fcd2
+      internalID: 1403696064259627084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0011
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20a0d6194455bc0b6ca154d6029723b
+      internalID: 3460697503424792750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0012
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b55970e1fa3a9ca7c7f5c0f4584dfb2d
+      internalID: 3074906188228047193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0013
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd5577adf5de990ba81b4db5079d33c5
+      internalID: 4064985315543567416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0014
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28aa0fa735eccd9be9a1ae8dbc5246cf
+      internalID: 1999130439311480065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NoisemakerGraphic__noisemaker_vfx_bodyIcon0015
+      rect:
+        serializedVersion: 2
+        x: 1640
+        y: 21
+        width: 105
+        height: 75
+      alignment: 9
+      pivot: {x: 0.5285714, y: 0.48}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd4ae1f07dec9a2ddc35a287939a29a
+      internalID: 3540060002435007004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0001: 2560006706278666755
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0002: 1407101143706370407
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0003: 2739252512241670566
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0004: 4268438527412907205
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0005: 1765927336890886001
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0006: 1374335174282585325
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0007: 1779206085128548533
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0008: 4347456735416459708
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0009: 1378273640808711262
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0010: 1403696064259627084
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0011: 3460697503424792750
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0012: 3074906188228047193
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0013: 4064985315543567416
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0014: 1999130439311480065
+      NoisemakerGraphic__noisemaker_vfx_bodyIcon0015: 3540060002435007004
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

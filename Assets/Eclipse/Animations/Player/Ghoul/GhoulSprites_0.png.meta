@@ -1,0 +1,1535 @@
+fileFormatVersion: 2
+guid: 7a896c5b655252846323502f0a9d7ed9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: EmergencyMeeting__beforeVoting_EMCrew
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1260
+        width: 255
+        height: 280
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71b9975817a5415b1cd2ebcaf83c456e
+      internalID: 2213767749739472234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0009
+      rect:
+        serializedVersion: 2
+        x: 1584
+        y: 1271
+        width: 250
+        height: 269
+      alignment: 9
+      pivot: {x: 1.404, y: 0.5501859}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e24630c7aa019b00c48b7ef17203180
+      internalID: 1504129145451948414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0010
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1269
+        width: 250
+        height: 271
+      alignment: 9
+      pivot: {x: 1.404, y: 0.5461255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f593d63c65e287a8890cb95173f85433
+      internalID: 1990644471080021712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0011
+      rect:
+        serializedVersion: 2
+        x: 1328
+        y: 1269
+        width: 250
+        height: 271
+      alignment: 9
+      pivot: {x: 1.404, y: 0.5461255}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5051b9ff1681ad1524ce9678d29ffca2
+      internalID: 2806959206683174231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0015
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3
+        width: 312
+        height: 233
+      alignment: 9
+      pivot: {x: 1.2243589, y: 0.5793992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6267f5054aad8aa66a1d3484a09861d
+      internalID: 4247883085103973406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0016
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3
+        width: 312
+        height: 233
+      alignment: 9
+      pivot: {x: 1.2243589, y: 0.5793992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c1fcd26b038d4c5b5ab79f7507932a
+      internalID: 502758464925499831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_imposter0017
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 3
+        width: 312
+        height: 233
+      alignment: 9
+      pivot: {x: 1.2243589, y: 0.5793992}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b06b5d0737d668ea08ab0accd1e92f2a
+      internalID: 810587069581321030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killGun_victim0009
+      rect:
+        serializedVersion: 2
+        x: 960
+        y: 4
+        width: 182
+        height: 232
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5689655}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3069a9ecdcef3f3f513edc0cfbc18e32
+      internalID: 361175678729532340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0033
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1267
+        width: 286
+        height: 273
+      alignment: 9
+      pivot: {x: 0.4370629, y: 0.5622711}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9321c86daeb057b2df566718c347e856
+      internalID: 845421921464632294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0034
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1264
+        width: 275
+        height: 276
+      alignment: 9
+      pivot: {x: 0.4509091, y: 0.5561594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ada3084d5914ff521424a53adf94074
+      internalID: 2224964006358402367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0035
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1269
+        width: 285
+        height: 271
+      alignment: 9
+      pivot: {x: 0.4350877, y: 0.5664206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07217c1f54812aaab78ca9b2ecd19e3b
+      internalID: 3825564074033733171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0036
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 1264
+        width: 275
+        height: 276
+      alignment: 9
+      pivot: {x: 0.4509091, y: 0.5561594}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a00bc101d06e849ca2bb0a9ae7b5a1c5
+      internalID: 1084953490414109075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0037
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 1269
+        width: 285
+        height: 271
+      alignment: 9
+      pivot: {x: 0.4350877, y: 0.5664206}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30da24e16d93e99646e2468ca61e2280
+      internalID: 3603957314370202300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0038
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 995
+        width: 296
+        height: 261
+      alignment: 9
+      pivot: {x: 0.4087838, y: 0.5842912}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d489dd4082e3f643de3b1994c464472
+      internalID: 3039301620911515778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0039
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 486
+        width: 408
+        height: 242
+      alignment: 9
+      pivot: {x: 0.252451, y: 0.6838843}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00d86fc9985ae51109d0b1828fda9f73
+      internalID: 3262973090486307603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0040
+      rect:
+        serializedVersion: 2
+        x: 252
+        y: 486
+        width: 408
+        height: 242
+      alignment: 9
+      pivot: {x: 0.252451, y: 0.6838843}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66122c9a964e02a77074948aadfdffdc
+      internalID: 2502750409096940663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0041
+      rect:
+        serializedVersion: 2
+        x: 1148
+        y: 5
+        width: 395
+        height: 231
+      alignment: 9
+      pivot: {x: 0.2506329, y: 0.7164502}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e17f2803e21eb79b7e16f5c145b7ebfa
+      internalID: 3297657270244494959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0042
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856fa5426b61ee9ee885da4cee1be273
+      internalID: 929660439992359126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0043
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a05c917b2fd66daab7b898c4571d76c8
+      internalID: 3049846542215217059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0044
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7f783be99a241739c54ee764216363e
+      internalID: 509503624441537828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0045
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f3490a51916385fa2eaf7fa2ac331c7
+      internalID: 3399554908391327600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0046
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5a344b1be23e8e6a8ddb12c256d7e3
+      internalID: 4591497363294411395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0047
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee5e24c7b1050166e9cff953997eee1
+      internalID: 1914745897593592675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations1__killstab_victim0048
+      rect:
+        serializedVersion: 2
+        x: 1112
+        y: 487
+        width: 403
+        height: 241
+      alignment: 9
+      pivot: {x: 0.2506203, y: 0.6825726}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1af6b083e69cc9ddb7b5ca095ae3f54
+      internalID: 2972239568975198544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_imp0003
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 2
+        width: 220
+        height: 234
+      alignment: 9
+      pivot: {x: 2.3272727, y: 0.5470086}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f41fc6bafef00ce310b629a6d85109
+      internalID: 1706306843664613303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0011
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1587
+        width: 923
+        height: 293
+      alignment: 9
+      pivot: {x: 0.3607801, y: 0.4846416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4575a86d18cf19382020092e66b57187
+      internalID: 897974818240160253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0012
+      rect:
+        serializedVersion: 2
+        x: 408
+        y: 1587
+        width: 923
+        height: 293
+      alignment: 9
+      pivot: {x: 0.3607801, y: 0.4846416}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a597df07d657abfa05a2aeb97ebb6519
+      internalID: 3631585810758142406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0013
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 738
+        width: 896
+        height: 246
+      alignment: 9
+      pivot: {x: 0.3895089, y: 0.4837398}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483518a3cd87d55182ae49226a9c1956
+      internalID: 1317261718127261923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0015
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 243
+        width: 928
+        height: 237
+      alignment: 9
+      pivot: {x: 0.3696121, y: 0.4978903}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c7d160588acd7867a172e248e5e43e8
+      internalID: 3115583131979550370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0016
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 243
+        width: 928
+        height: 237
+      alignment: 9
+      pivot: {x: 0.3696121, y: 0.4978903}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7d71231a9951f5f238a32b848a4397
+      internalID: 4103698199266912667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KillAnimations3__killRHM_impskin0017
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 242
+        width: 912
+        height: 238
+      alignment: 9
+      pivot: {x: 0.3684211, y: 0.4915966}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb559ba480f10409c7fb8c1efccf645c
+      internalID: 2797779671000422165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 251
+        height: 234
+      alignment: 9
+      pivot: {x: 0.5059761, y: 0.5021368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e4a6a0ac4fc344634288179fa94a1f
+      internalID: 2934989491076129391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PhantomVanishAnim__Phantom_vanish_poof0008
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 2
+        width: 251
+        height: 234
+      alignment: 9
+      pivot: {x: 0.5059761, y: 0.5021368}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11495951932dc339dab7e23c44b32c98
+      internalID: 3722783408596295176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0001
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1565
+        width: 200
+        height: 315
+      alignment: 9
+      pivot: {x: 0.525, y: 0.515873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e5bf4fd02ab6dd102ad0f02ed21ee2
+      internalID: 485138392279655897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0002
+      rect:
+        serializedVersion: 2
+        x: 204
+        y: 1565
+        width: 200
+        height: 315
+      alignment: 9
+      pivot: {x: 0.525, y: 0.515873}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a04f3bcfb862a354ca028cdb517b421
+      internalID: 735381508100895465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0003
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1546
+        width: 200
+        height: 334
+      alignment: 9
+      pivot: {x: 0.525, y: 0.486527}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2cfee48e279dc6db7790fca3080ca42
+      internalID: 174625459825936596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0004
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 486
+        width: 202
+        height: 242
+      alignment: 9
+      pivot: {x: 0.529703, y: 0.6756198}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93ed44fb55cd9de870ef5c49b80678be
+      internalID: 1327808567899343988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0005
+      rect:
+        serializedVersion: 2
+        x: 664
+        y: 486
+        width: 235
+        height: 242
+      alignment: 9
+      pivot: {x: 0.5957446, y: 0.67562}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7049757bce5c67c5ab807553faa6db4
+      internalID: 2816344426513938028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0006
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 739
+        width: 244
+        height: 245
+      alignment: 9
+      pivot: {x: 0.6106557, y: 0.6673471}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07116d75e325137252a5ce97f725cfa4
+      internalID: 4556638156071140763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0007
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 485
+        width: 246
+        height: 243
+      alignment: 9
+      pivot: {x: 0.605691, y: 0.6646089}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fdb92f25eb9b4380abd35fb1e39df9
+      internalID: 534214483470273302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0008
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1268
+        width: 200
+        height: 272
+      alignment: 9
+      pivot: {x: 0.515, y: 0.5937501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2ce847468cf8b7c6c2381f1f9d55d3
+      internalID: 2643404316987198700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0009
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 1268
+        width: 200
+        height: 272
+      alignment: 9
+      pivot: {x: 0.515, y: 0.5937501}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33293338aadb95965a342cbd5f1a940a
+      internalID: 1976017104782664409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0010
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 1587
+        width: 200
+        height: 293
+      alignment: 9
+      pivot: {x: 0.515, y: 0.5511945}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a77ea927e267a9cd5a9acaa68338fea
+      internalID: 59349932248745781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0012
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1595
+        width: 246
+        height: 285
+      alignment: 9
+      pivot: {x: 0.4268293, y: 0.5666665}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ed448b8d940084a7e79157786fb4c8
+      internalID: 1328552216470666305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Climbup0013
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 1588
+        width: 246
+        height: 292
+      alignment: 9
+      pivot: {x: 0.4268293, y: 0.5770549}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b082b51520dd0164bcf7811ebb520643
+      internalID: 2735836996328381039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0007
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 6
+        width: 159
+        height: 230
+      alignment: 9
+      pivot: {x: 0.5031448, y: 0.4434783}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb3a2c6a0ea954cf6ceaa48781c6e8bb
+      internalID: 197441556105607226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__Walk0008
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 3
+        width: 159
+        height: 233
+      alignment: 9
+      pivot: {x: 0.5031446, y: 0.4377682}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee4dac172c2c6492bf0504bfe182957
+      internalID: 3858386069924281735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAnimations__climbdown
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 992
+        width: 200
+        height: 264
+      alignment: 9
+      pivot: {x: 0.4975, y: 0.5132577}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a6649fb59fc73bb96adad73f274208
+      internalID: 3610745041035057442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0011
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 991
+        width: 234
+        height: 265
+      alignment: 9
+      pivot: {x: 0.5491453, y: 0.6792452}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2f011649386075b61306f619b16e8c
+      internalID: 2871953998296134209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0012
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 991
+        width: 234
+        height: 265
+      alignment: 9
+      pivot: {x: 0.5491453, y: 0.6792453}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ecf1feb0f2ea57c85994f9ade68c310
+      internalID: 2495449026215638861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0013
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 735
+        width: 220
+        height: 249
+      alignment: 9
+      pivot: {x: 0.556818, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 745b079fd7f34d8ccea03adf767579e6
+      internalID: 1788049404290765468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0014
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 735
+        width: 220
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5568182, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b551b093c9e2b2cc86237cc89dbb153f
+      internalID: 3908617122403902002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0015
+      rect:
+        serializedVersion: 2
+        x: 984
+        y: 1002
+        width: 217
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5552995, y: 0.7125984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05f981cfc8d0148bb5ce783b466d25dd
+      internalID: 3286587127896221740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0016
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1002
+        width: 217
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5552997, y: 0.7125984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385e6309eeaf479769897943d35fc652
+      internalID: 4230372473963245995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0017
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1003
+        width: 215
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5744186, y: 0.7114625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 708b37cec32ad29eee92b5f18d01bc30
+      internalID: 921131819511641790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0018
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 1003
+        width: 215
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5744186, y: 0.7114625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99936ab3709be702670d90bd6d123c91
+      internalID: 289662366373076420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0019
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 735
+        width: 220
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5704546, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9cc947ac0c2b960b78ee6357dec15e5
+      internalID: 3057591271472030360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0020
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 735
+        width: 220
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5704546, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9569dd62338f0a35785eebca1e42eb4
+      internalID: 1320408355183193387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0021
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1003
+        width: 220
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5568184, y: 0.7114625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5895fcafdbb8ada8399bc6d4a6e3252f
+      internalID: 2042573576166418679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0022
+      rect:
+        serializedVersion: 2
+        x: 1432
+        y: 1003
+        width: 220
+        height: 253
+      alignment: 9
+      pivot: {x: 0.5568184, y: 0.7114625}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db54269e0c94aef2cdaa9de02f4c0d7c
+      internalID: 880961814836257608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0023
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1002
+        width: 217
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5552997, y: 0.7125984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c700f857a382f4b79e8f7172d244fcfa
+      internalID: 1960239327212293699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0024
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 1002
+        width: 217
+        height: 254
+      alignment: 9
+      pivot: {x: 0.5552997, y: 0.7125984}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecda063a4f732fc536d8ca6128a6539a
+      internalID: 3404673329892863090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0025
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 735
+        width: 215
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5744187, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17a03f806ab2d6a00ea6d36cdb11a71
+      internalID: 992850256733064771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shapeshift__Shapeshift0026
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 735
+        width: 215
+        height: 249
+      alignment: 9
+      pivot: {x: 0.5744187, y: 0.7228916}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27dc3ad1b417d57f6ad6b0abd5dbc3a9
+      internalID: 2214403033239960181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      EmergencyMeeting__beforeVoting_EMCrew: 2213767749739472234
+      KillAnimations1__killGun_imposter0009: 1504129145451948414
+      KillAnimations1__killGun_imposter0010: 1990644471080021712
+      KillAnimations1__killGun_imposter0011: 2806959206683174231
+      KillAnimations1__killGun_imposter0015: 4247883085103973406
+      KillAnimations1__killGun_imposter0016: 502758464925499831
+      KillAnimations1__killGun_imposter0017: 810587069581321030
+      KillAnimations1__killGun_victim0009: 361175678729532340
+      KillAnimations1__killstab_victim0033: 845421921464632294
+      KillAnimations1__killstab_victim0034: 2224964006358402367
+      KillAnimations1__killstab_victim0035: 3825564074033733171
+      KillAnimations1__killstab_victim0036: 1084953490414109075
+      KillAnimations1__killstab_victim0037: 3603957314370202300
+      KillAnimations1__killstab_victim0038: 3039301620911515778
+      KillAnimations1__killstab_victim0039: 3262973090486307603
+      KillAnimations1__killstab_victim0040: 2502750409096940663
+      KillAnimations1__killstab_victim0041: 3297657270244494959
+      KillAnimations1__killstab_victim0042: 929660439992359126
+      KillAnimations1__killstab_victim0043: 3049846542215217059
+      KillAnimations1__killstab_victim0044: 509503624441537828
+      KillAnimations1__killstab_victim0045: 3399554908391327600
+      KillAnimations1__killstab_victim0046: 4591497363294411395
+      KillAnimations1__killstab_victim0047: 1914745897593592675
+      KillAnimations1__killstab_victim0048: 2972239568975198544
+      KillAnimations3__killRHM_imp0003: 1706306843664613303
+      KillAnimations3__killRHM_impskin0011: 897974818240160253
+      KillAnimations3__killRHM_impskin0012: 3631585810758142406
+      KillAnimations3__killRHM_impskin0013: 1317261718127261923
+      KillAnimations3__killRHM_impskin0015: 3115583131979550370
+      KillAnimations3__killRHM_impskin0016: 4103698199266912667
+      KillAnimations3__killRHM_impskin0017: 2797779671000422165
+      PhantomVanishAnim__Phantom_vanish_poof0007: 2934989491076129391
+      PhantomVanishAnim__Phantom_vanish_poof0008: 3722783408596295176
+      PlayerAnimations__Climbup0001: 485138392279655897
+      PlayerAnimations__Climbup0002: 735381508100895465
+      PlayerAnimations__Climbup0003: 174625459825936596
+      PlayerAnimations__Climbup0004: 1327808567899343988
+      PlayerAnimations__Climbup0005: 2816344426513938028
+      PlayerAnimations__Climbup0006: 4556638156071140763
+      PlayerAnimations__Climbup0007: 534214483470273302
+      PlayerAnimations__Climbup0008: 2643404316987198700
+      PlayerAnimations__Climbup0009: 1976017104782664409
+      PlayerAnimations__Climbup0010: 59349932248745781
+      PlayerAnimations__Climbup0012: 1328552216470666305
+      PlayerAnimations__Climbup0013: 2735836996328381039
+      PlayerAnimations__Walk0007: 197441556105607226
+      PlayerAnimations__Walk0008: 3858386069924281735
+      PlayerAnimations__climbdown: 3610745041035057442
+      Shapeshift__Shapeshift0011: 2871953998296134209
+      Shapeshift__Shapeshift0012: 2495449026215638861
+      Shapeshift__Shapeshift0013: 1788049404290765468
+      Shapeshift__Shapeshift0014: 3908617122403902002
+      Shapeshift__Shapeshift0015: 3286587127896221740
+      Shapeshift__Shapeshift0016: 4230372473963245995
+      Shapeshift__Shapeshift0017: 921131819511641790
+      Shapeshift__Shapeshift0018: 289662366373076420
+      Shapeshift__Shapeshift0019: 3057591271472030360
+      Shapeshift__Shapeshift0020: 1320408355183193387
+      Shapeshift__Shapeshift0021: 2042573576166418679
+      Shapeshift__Shapeshift0022: 880961814836257608
+      Shapeshift__Shapeshift0023: 1960239327212293699
+      Shapeshift__Shapeshift0024: 3404673329892863090
+      Shapeshift__Shapeshift0025: 992850256733064771
+      Shapeshift__Shapeshift0026: 2214403033239960181
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

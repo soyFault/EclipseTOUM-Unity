@@ -1,0 +1,2085 @@
+fileFormatVersion: 2
+guid: afa39153eb91adb493b3c61ffbd2a88e
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 4096
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 0
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: 12
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: UiButtons__1066_116
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 136
+        width: 256
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82c4ae98d8763ec0d5a35771bdef1dc
+      internalID: 13806024904587590
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__501_23
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 399
+        width: 189
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ea61ce7e9e0d4f6c2732cba73d8ac0d
+      internalID: 1799773599600383248
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__999_576
+      rect:
+        serializedVersion: 2
+        x: 3788
+        y: 436
+        width: 154
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbcbbe14bb0929de4002fa34d3d744a
+      internalID: 3037981233490523611
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1176_340
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 136
+        width: 148
+        height: 140
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11e6a572121c61cc222d28e333cb938e
+      internalID: 3052963439638426285
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1386_4
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 158
+        width: 118
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1140a09ca1221b72da800723d3a66545
+      internalID: 1009990284623599427
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1157_645
+      rect:
+        serializedVersion: 2
+        x: 1044
+        y: 158
+        width: 118
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d36b337f38818597726355d91428b3
+      internalID: 222216030390532900
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1244_769
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 158
+        width: 118
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa702fc49cffc713ee3b971714afc79c
+      internalID: 4519909691335924024
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1123_769
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 158
+        width: 118
+        height: 118
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8605991933126ddb55e0523ef8fb0802
+      internalID: 3902966879524955872
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__916_5
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 174
+        width: 102
+        height: 102
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3145a7f4d03a0861260b9a3947163ab3
+      internalID: 4147196497386730599
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1461_268
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 178
+        width: 98
+        height: 98
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b35286a92b06ee5ea9d992be2b2e2911
+      internalID: 3365043000383294111
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1711_601
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a9c9024fa51be17e9ede162454f8791
+      internalID: 3353736131537760980
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1757_813
+      rect:
+        serializedVersion: 2
+        x: 2020
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3e512d7ab1972e32770d612e3ad91d
+      internalID: 1513819153299992772
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1005_482
+      rect:
+        serializedVersion: 2
+        x: 2124
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 862918a71b0c14bbc9b0f75e7d3235e7
+      internalID: 3452101838532675202
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1861_837
+      rect:
+        serializedVersion: 2
+        x: 2228
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e82ee7b9207bed560468fc5fa08b6cc
+      internalID: 635253893991640062
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1940_685
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1384d41fb5617cf7e2f54c1913196fb
+      internalID: 3335968007812881488
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1577_396
+      rect:
+        serializedVersion: 2
+        x: 2436
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8e8afefb503e14276212b87603f4c3
+      internalID: 1054814680989593435
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1412_490
+      rect:
+        serializedVersion: 2
+        x: 2540
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77d3e6b91fca0f9ff2bf372020f2e7f3
+      internalID: 4425532054106164046
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1620_495
+      rect:
+        serializedVersion: 2
+        x: 2644
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60cedc4844e96404d2f10bbb68c21e9
+      internalID: 487018868939976702
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1308_486
+      rect:
+        serializedVersion: 2
+        x: 2748
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1e25e5bb11e2008c9dc6d68324e28b
+      internalID: 3937090027134763685
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1759_931
+      rect:
+        serializedVersion: 2
+        x: 2852
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634423950e8031451a1be40257d6e0bd
+      internalID: 2325615705113896898
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1109_482
+      rect:
+        serializedVersion: 2
+        x: 2956
+        y: 184
+        width: 102
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b711510ed9f7470307a542c9b43b9c
+      internalID: 1821074717611732700
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1275_258
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 56
+        width: 80
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91dfeb037f420aab15c87fd63fc3a5c4
+      internalID: 1076458262581241156
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1407_584
+      rect:
+        serializedVersion: 2
+        x: 1120
+        y: 55
+        width: 78
+        height: 81
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61db0f037440d4d769ab0746d3abe1a
+      internalID: 2904056343682033409
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1219_580
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 75
+        width: 61
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f24fa8afd535795f4182a3e077b7f3b
+      internalID: 1845096984728631060
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1879_715
+      rect:
+        serializedVersion: 2
+        x: 3676
+        y: 77
+        width: 59
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d8844b368f11c9f9547e190f0580ed
+      internalID: 1385505168780347268
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1965_840
+      rect:
+        serializedVersion: 2
+        x: 3736
+        y: 77
+        width: 59
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51ab05011e11c5225f8afa3529e73e7
+      internalID: 3328283587340200309
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1876_654
+      rect:
+        serializedVersion: 2
+        x: 3796
+        y: 77
+        width: 59
+        height: 59
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58c2bebcc8bf3380f36e3c067641b50
+      internalID: 3700142984022968341
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__876_489
+      rect:
+        serializedVersion: 2
+        x: 4024
+        y: 88
+        width: 60
+        height: 48
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d043bdcae51932cfeb962010733b415
+      internalID: 1601945058702112613
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__938_490
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1
+        width: 36
+        height: 47
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fabfdbcc770ef83ef000dff976837b6b
+      internalID: 2589249054219806402
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__976_493
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 4
+        width: 27
+        height: 44
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b096c4765983b73a056f6420879e4ca5
+      internalID: 913919775925143220
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1_4
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 25
+        width: 28
+        height: 23
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7117c09f05e5513967ec9708e8d44b41
+      internalID: 1608332566590812917
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__2_716
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 278
+        width: 1126
+        height: 306
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903b7a2004ad982ed62577834f026bbd
+      internalID: 2337682779285827792
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1362_784
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 156
+        width: 120
+        height: 120
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95baf3d6c5adfb5ce2c07645448b1d2c
+      internalID: 1963916208617246691
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1963_777
+      rect:
+        serializedVersion: 2
+        x: 3356
+        y: 73
+        width: 63
+        height: 63
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 248e9b0a3780e7e28af5ff211c883f96
+      internalID: 103750634051738543
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__543_487
+      rect:
+        serializedVersion: 2
+        x: 2212
+        y: 346
+        width: 270
+        height: 238
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f225d574238d70d78490d8403558fb17
+      internalID: 1088624831824221204
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__0_458
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 317
+        width: 271
+        height: 267
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b15db5b5461058c0b986d15458d6b3c
+      internalID: 3868836665851552967
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__271_459
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 318
+        width: 270
+        height: 266
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 070c37a440343f41eb24dc5db0a7b928
+      internalID: 546787840064621668
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__813_544
+      rect:
+        serializedVersion: 2
+        x: 3448
+        y: 403
+        width: 181
+        height: 181
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af0303fc463d21784d9bfe9f6397496
+      internalID: 2083271282614829795
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1814_657
+      rect:
+        serializedVersion: 2
+        x: 3548
+        y: 75
+        width: 62
+        height: 61
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b9c5bbadb253d56933434f19510dd3
+      internalID: 3749154011228812289
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1566_588
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 54
+        width: 82
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852aeaa08251ab9d74aa210881533c06
+      internalID: 1716962128738554345
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1489_586
+      rect:
+        serializedVersion: 2
+        x: 1280
+        y: 56
+        width: 74
+        height: 80
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d757d8897e208755f6428289a0ba0b5
+      internalID: 986072305623566310
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1817_562
+      rect:
+        serializedVersion: 2
+        x: 3544
+        y: 187
+        width: 88
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51275ae217153f235a8012fcd36ba190
+      internalID: 2088226486938536668
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1153_577
+      rect:
+        serializedVersion: 2
+        x: 3240
+        y: 71
+        width: 65
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ea2f34adc0e726441c883de27ea191c
+      internalID: 1133558038948280680
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1812_468
+      rect:
+        serializedVersion: 2
+        x: 1608
+        y: 181
+        width: 98
+        height: 95
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1d6eb669e0c2ebac114f18bd0b53d4e
+      internalID: 2581677979858175767
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1910_462
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 53
+        width: 82
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82f7226917126e4f04e4d7341c8b80a
+      internalID: 283024615655475857
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__271_213
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 332
+        width: 265
+        height: 252
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad672de2d6d1d50e4121be1106c56c6
+      internalID: 3448804106057184616
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__0_182
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 307
+        width: 271
+        height: 277
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6403eb2d622ac08c388152b829c58ff
+      internalID: 2124870802790325742
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1028_257
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 52
+        width: 81
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42c77e7398b9678e996f15762289eb39
+      internalID: 3129206688070441444
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__1109_259
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 54
+        width: 82
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60db45aa5f7d0bbb93c1c1b73e1728da
+      internalID: 917448928627150060
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__691_29
+      rect:
+        serializedVersion: 2
+        x: 2484
+        y: 359
+        width: 232
+        height: 225
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e365742986920adb65a3949a08094d3
+      internalID: 3449350074982680865
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiButtons__152_28
+      rect:
+        serializedVersion: 2
+        x: 3632
+        y: 423
+        width: 155
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07265659cd461c5c46a30676322b1faa
+      internalID: 900096551948044921
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1344_9
+      rect:
+        serializedVersion: 2
+        x: 3360
+        y: 186
+        width: 90
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9166b252acb958ed76652ab065d737f
+      internalID: 3306554599763908016
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1359_101
+      rect:
+        serializedVersion: 2
+        x: 3452
+        y: 186
+        width: 90
+        height: 90
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b74d9a1a4035b774bff672281e059a
+      internalID: 793351962535741996
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1607_72
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 74
+        width: 63
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef89776d72673a8f313cfd15c6f701f3
+      internalID: 53672123823590133
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1607_8
+      rect:
+        serializedVersion: 2
+        x: 3484
+        y: 74
+        width: 61
+        height: 62
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7087c850e0d21944d2982dcc997c009c
+      internalID: 3465903260696000417
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__0_633
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 585
+        width: 1286
+        height: 723
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60bab4d41003cae92b4fa569106e5d22
+      internalID: 4145973824608118785
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1852_1304
+      rect:
+        serializedVersion: 2
+        x: 3968
+        y: 84
+        width: 56
+        height: 52
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a57c5338c0c8cb090998d191e0e0758a
+      internalID: 2625649969899483874
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1284_848
+      rect:
+        serializedVersion: 2
+        x: 1728
+        y: 802
+        width: 420
+        height: 506
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25a56450eb0e4b09642ecaee599d3109
+      internalID: 1973513844518058079
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1734_596
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 53
+        width: 91
+        height: 83
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d916fb788ed895d2fc36093af86050cc
+      internalID: 772316030954297285
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1824_603
+      rect:
+        serializedVersion: 2
+        x: 1428
+        y: 60
+        width: 78
+        height: 76
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e43b17156adfbc2a425be40a8f6ef241
+      internalID: 3387322611917690456
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1601_138
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 70
+        width: 68
+        height: 66
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c0576cd62336c9ebf90ad9d7a716373
+      internalID: 1856139456309753309
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MainMenuSprites__1437_14
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 52
+        width: 90
+        height: 84
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21e88ee52c93767bec313dab44bc6029
+      internalID: 3653005805807921990
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiSprites__209_161
+      rect:
+        serializedVersion: 2
+        x: 1708
+        y: 182
+        width: 102
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3129f1e43c8295482d9909e2a65decd2
+      internalID: 3299782287466361007
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiSprites__105_65
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 182
+        width: 102
+        height: 94
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697551a69eea26783793849631fab42d
+      internalID: 3975378525808910963
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiSprites__824_163
+      rect:
+        serializedVersion: 2
+        x: 3060
+        y: 184
+        width: 99
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb31cc64f8d9f3dbcf979f28764377c
+      internalID: 684432118291668169
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiSprites__622_163
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 184
+        width: 99
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e99bf7b006b45836ddceb2891e7c58a
+      internalID: 3791669502315432081
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: UiSprites__521_163
+      rect:
+        serializedVersion: 2
+        x: 3260
+        y: 184
+        width: 99
+        height: 92
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00351501fb028c313b5e7fa65bacf1e8
+      internalID: 4530803604333715806
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__1296_1399
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 660
+        width: 438
+        height: 648
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0219fff91e778c2953b61572b7b22eb0
+      internalID: 3944694907234984737
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__1_334
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 49
+        width: 598
+        height: 87
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd57035936b3281581b6f00af22c9b3d
+      internalID: 1514850305353353899
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__1736_1773
+      rect:
+        serializedVersion: 2
+        x: 3632
+        y: 188
+        width: 88
+        height: 88
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1c09ba761455295fdc146c5f0849cf
+      internalID: 2812525252726119582
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__601_380
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 45
+        width: 1176
+        height: 3
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e276024c2e5d31124471ea3df0ebcf33
+      internalID: 3234660016786192038
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__1200_311
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 63
+        width: 600
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1526675b07f7cdc5c119cef8adae4f
+      internalID: 620297114592994441
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LobbyReworkAssets__0_265
+      rect:
+        serializedVersion: 2
+        x: 2108
+        y: 67
+        width: 605
+        height: 69
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df0514408a3f2aa18001c6d1a954846
+      internalID: 977015057464143546
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__1_694
+      rect:
+        serializedVersion: 2
+        x: 2716
+        y: 397
+        width: 177
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3c5c366e4742fd3576f9151d9a9d9d
+      internalID: 1249278829759771499
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__180_694
+      rect:
+        serializedVersion: 2
+        x: 2896
+        y: 397
+        width: 177
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9a4208f0efb85e06355e72196c9e1f3
+      internalID: 2395190115440001399
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__407_836
+      rect:
+        serializedVersion: 2
+        x: 3076
+        y: 397
+        width: 177
+        height: 187
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc8be0cad7d9f3023d712fca098c9642
+      internalID: 3075333459938786135
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__651_965
+      rect:
+        serializedVersion: 2
+        x: 3856
+        y: 78
+        width: 52
+        height: 58
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 065a94dc7936b126aa9e206ac4bbcc61
+      internalID: 2038472563800749554
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__2_885
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 139
+        width: 398
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 167352160683f6092fa9775d47d3e2db
+      internalID: 4557783902451974133
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: inventorySprites__589_964
+      rect:
+        serializedVersion: 2
+        x: 3908
+        y: 79
+        width: 57
+        height: 57
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79bf99089331941a1844cd4a7488d2d5
+      internalID: 3026791399926853729
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__194_0
+      rect:
+        serializedVersion: 2
+        x: 2948
+        y: 878
+        width: 186
+        height: 430
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0203ffc82ba7672388fe36063bf1ddb
+      internalID: 2367032172042019739
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__0_0
+      rect:
+        serializedVersion: 2
+        x: 3136
+        y: 878
+        width: 186
+        height: 430
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a32bc2f3712f5e96b1599b0a5f211238
+      internalID: 3161621778834770990
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__642_144
+      rect:
+        serializedVersion: 2
+        x: 3308
+        y: 72
+        width: 48
+        height: 64
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 392042d640f8a471ae2291cacbd6476b
+      internalID: 909178797839707263
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__791_0
+      rect:
+        serializedVersion: 2
+        x: 1356
+        y: 59
+        width: 34
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa867ff5703b9fe47d0844c3de8be1e
+      internalID: 530750778699490957
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__698_144
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 59
+        width: 34
+        height: 77
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f59f96c0ca68a7582f4c197c03c314e
+      internalID: 3093472372122880638
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__730_70
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 7
+        width: 42
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 189552eb7fc0d44f1f9fd3c42c2014b0
+      internalID: 3096591783960948128
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: accounts_IDcard__0_0
+      rect:
+        serializedVersion: 2
+        x: 2148
+        y: 825
+        width: 800
+        height: 483
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39d15236700bb86c85ba83e867ee33e
+      internalID: 371984117401725128
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: NewItemDot__0_0
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 7
+        width: 41
+        height: 41
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a171f41246d95e1f6638e6567866896
+      internalID: 2026637143125605045
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuOption__0_0
+      rect:
+        serializedVersion: 2
+        x: 2784
+        y: 71
+        width: 225
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a05aaa7f16a629a1a81022cb5db6754
+      internalID: 217380972181984453
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MenuOptionActive__0_0
+      rect:
+        serializedVersion: 2
+        x: 3012
+        y: 71
+        width: 225
+        height: 65
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc848a11219a09145cf992385b04695
+      internalID: 4305539840027400681
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      UiButtons__1066_116: 13806024904587590
+      UiButtons__501_23: 1799773599600383248
+      UiButtons__999_576: 3037981233490523611
+      UiButtons__1176_340: 3052963439638426285
+      UiButtons__1386_4: 1009990284623599427
+      UiButtons__1157_645: 222216030390532900
+      UiButtons__1244_769: 4519909691335924024
+      UiButtons__1123_769: 3902966879524955872
+      UiButtons__916_5: 4147196497386730599
+      UiButtons__1461_268: 3365043000383294111
+      UiButtons__1711_601: 3353736131537760980
+      UiButtons__1757_813: 1513819153299992772
+      UiButtons__1005_482: 3452101838532675202
+      UiButtons__1861_837: 635253893991640062
+      UiButtons__1940_685: 3335968007812881488
+      UiButtons__1577_396: 1054814680989593435
+      UiButtons__1412_490: 4425532054106164046
+      UiButtons__1620_495: 487018868939976702
+      UiButtons__1308_486: 3937090027134763685
+      UiButtons__1759_931: 2325615705113896898
+      UiButtons__1109_482: 1821074717611732700
+      UiButtons__1275_258: 1076458262581241156
+      UiButtons__1407_584: 2904056343682033409
+      UiButtons__1219_580: 1845096984728631060
+      UiButtons__1879_715: 1385505168780347268
+      UiButtons__1965_840: 3328283587340200309
+      UiButtons__1876_654: 3700142984022968341
+      UiButtons__876_489: 1601945058702112613
+      UiButtons__938_490: 2589249054219806402
+      UiButtons__976_493: 913919775925143220
+      UiButtons__1_4: 1608332566590812917
+      UiButtons__2_716: 2337682779285827792
+      UiButtons__1362_784: 1963916208617246691
+      UiButtons__1963_777: 103750634051738543
+      UiButtons__543_487: 1088624831824221204
+      UiButtons__0_458: 3868836665851552967
+      UiButtons__271_459: 546787840064621668
+      UiButtons__813_544: 2083271282614829795
+      UiButtons__1814_657: 3749154011228812289
+      UiButtons__1566_588: 1716962128738554345
+      UiButtons__1489_586: 986072305623566310
+      UiButtons__1817_562: 2088226486938536668
+      UiButtons__1153_577: 1133558038948280680
+      UiButtons__1812_468: 2581677979858175767
+      UiButtons__1910_462: 283024615655475857
+      UiButtons__271_213: 3448804106057184616
+      UiButtons__0_182: 2124870802790325742
+      UiButtons__1028_257: 3129206688070441444
+      UiButtons__1109_259: 917448928627150060
+      UiButtons__691_29: 3449350074982680865
+      UiButtons__152_28: 900096551948044921
+      MainMenuSprites__1344_9: 3306554599763908016
+      MainMenuSprites__1359_101: 793351962535741996
+      MainMenuSprites__1607_72: 53672123823590133
+      MainMenuSprites__1607_8: 3465903260696000417
+      MainMenuSprites__0_633: 4145973824608118785
+      MainMenuSprites__1852_1304: 2625649969899483874
+      MainMenuSprites__1284_848: 1973513844518058079
+      MainMenuSprites__1734_596: 772316030954297285
+      MainMenuSprites__1824_603: 3387322611917690456
+      MainMenuSprites__1601_138: 1856139456309753309
+      MainMenuSprites__1437_14: 3653005805807921990
+      UiSprites__209_161: 3299782287466361007
+      UiSprites__105_65: 3975378525808910963
+      UiSprites__824_163: 684432118291668169
+      UiSprites__622_163: 3791669502315432081
+      UiSprites__521_163: 4530803604333715806
+      LobbyReworkAssets__1296_1399: 3944694907234984737
+      LobbyReworkAssets__1_334: 1514850305353353899
+      LobbyReworkAssets__1736_1773: 2812525252726119582
+      LobbyReworkAssets__601_380: 3234660016786192038
+      LobbyReworkAssets__1200_311: 620297114592994441
+      LobbyReworkAssets__0_265: 977015057464143546
+      inventorySprites__1_694: 1249278829759771499
+      inventorySprites__180_694: 2395190115440001399
+      inventorySprites__407_836: 3075333459938786135
+      inventorySprites__651_965: 2038472563800749554
+      inventorySprites__2_885: 4557783902451974133
+      inventorySprites__589_964: 3026791399926853729
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__194_0: 2367032172042019739
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__0_0: 3161621778834770990
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__642_144: 909178797839707263
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__791_0: 530750778699490957
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__698_144: 3093472372122880638
+      sactx-0-1024x512-DXT5_BC3-qcSpriteAtlas-4dccda6a__730_70: 3096591783960948128
+      accounts_IDcard__0_0: 371984117401725128
+      NewItemDot__0_0: 2026637143125605045
+      MenuOption__0_0: 217380972181984453
+      MenuOptionActive__0_0: 4305539840027400681
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName: eclipse-assets
+  assetBundleVariant:

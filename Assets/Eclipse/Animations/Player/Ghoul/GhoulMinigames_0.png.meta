@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: 141e54ab50689be2982c383320f138d9
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0001
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 267
+        width: 171
+        height: 137
+      alignment: 9
+      pivot: {x: 0.5204678, y: 0.5802919}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f942610628094e7c920a5f20e7b0efd
+      internalID: 3294456920301428865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0002
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 142
+        height: 133
+      alignment: 9
+      pivot: {x: 0.6056338, y: 0.5977443}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9472391a923b17c33ac1b3ab15924a7a
+      internalID: 2156849281127969267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0004
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 19
+        width: 122
+        height: 117
+      alignment: 9
+      pivot: {x: 0.4999999, y: 0.6880342}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9ce8fec3d651072c48cafa98719e023
+      internalID: 731077666689109065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0005
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 107
+        width: 102
+        height: 29
+      alignment: 9
+      pivot: {x: 0.4901961, y: 2.6034482}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ae894532219a56beddfe6a2284e069
+      internalID: 3658540508584014104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0006
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 243
+        width: 179
+        height: 161
+      alignment: 9
+      pivot: {x: 0.5083799, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ce95da2276640547e197765717b43e
+      internalID: 2862984828924839303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0007
+      rect:
+        serializedVersion: 2
+        x: 1372
+        y: 258
+        width: 173
+        height: 146
+      alignment: 9
+      pivot: {x: 0.5086706, y: 0.5445205}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802a94dec9c83cdf5820beaa5520c5db
+      internalID: 1850974332457047486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BoardingPass__panel_boarding_Face0008
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 256
+        width: 143
+        height: 148
+      alignment: 9
+      pivot: {x: 0.5034964, y: 0.5304054}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4700397b0674f5d2ae8e26474c67b6
+      internalID: 380579863607330520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardSlide__admin_Card
+      rect:
+        serializedVersion: 2
+        x: 1552
+        y: 266
+        width: 227
+        height: 138
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e211353aefe06a33cdcf9f4f2a20d9
+      internalID: 2264656897763973889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: CardSlide__admin_Wallet
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 236
+        width: 478
+        height: 168
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b8237c6e9a58055b7e42f230ddc851
+      internalID: 4295514391139356486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: TalkingEmblems__no_crew
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 141
+        width: 244
+        height: 263
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e817b374434fd11a606f6dc9510d142f
+      internalID: 952199947390787705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WashUp__dirty_interior
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 219
+        width: 139
+        height: 185
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06bfba598626f01580e9313ca5e690f8
+      internalID: 3267021396067916035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: WashUp__dirty_outline
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 199
+        width: 158
+        height: 205
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8a26c6e655d7d7c3d6437a92b1c04f7
+      internalID: 1603627759222362644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      BoardingPass__panel_boarding_Face0001: 3294456920301428865
+      BoardingPass__panel_boarding_Face0002: 2156849281127969267
+      BoardingPass__panel_boarding_Face0004: 731077666689109065
+      BoardingPass__panel_boarding_Face0005: 3658540508584014104
+      BoardingPass__panel_boarding_Face0006: 2862984828924839303
+      BoardingPass__panel_boarding_Face0007: 1850974332457047486
+      BoardingPass__panel_boarding_Face0008: 380579863607330520
+      CardSlide__admin_Card: 2264656897763973889
+      CardSlide__admin_Wallet: 4295514391139356486
+      TalkingEmblems__no_crew: 952199947390787705
+      WashUp__dirty_interior: 3267021396067916035
+      WashUp__dirty_outline: 1603627759222362644
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

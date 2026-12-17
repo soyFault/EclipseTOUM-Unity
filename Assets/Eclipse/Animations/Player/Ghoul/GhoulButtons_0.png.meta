@@ -1,0 +1,391 @@
+fileFormatVersion: 2
+guid: ed18ea884089a9302b42f77594082fb1
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Buttons__roles_protect_ability
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 110
+        height: 112
+      alignment: 9
+      pivot: {x: 0.5, y: 0.4196428}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba13c26c29624fc9b36a6edc9dbb3b7
+      internalID: 2841028593003419500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons__roles_shapeshift_ability
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 11
+        width: 115
+        height: 101
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3811881}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b94f7c25d89dca72293c5e2e86ad1b0
+      internalID: 49730025227050552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons__roles_vent_ability
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 39
+        width: 110
+        height: 73
+      alignment: 9
+      pivot: {x: 0.5, y: 0.1986301}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4adb4e127069365e5fb6a1c0fc082797
+      internalID: 3813924623333340447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons__sabotage
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 2
+        width: 106
+        height: 110
+      alignment: 9
+      pivot: {x: 0.5094339, y: 0.4909091}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa06bcbffc24afb6e6d8e2220942db69
+      internalID: 2250871010411845619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Buttons__vent
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 40
+        width: 110
+        height: 72
+      alignment: 9
+      pivot: {x: 0.5, y: 0.3055556}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9aa38c6befb9cbacfa0274d0be3894a
+      internalID: 1258240318432196483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HauntSheet__HauntButton-GhostsInactive
+      rect:
+        serializedVersion: 2
+        x: 348
+        y: 23
+        width: 172
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c776b959403dfbaf992aaf2b34408cbb
+      internalID: 1717792355818442393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HauntSheet__Hauntbutton-GhostsActive
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 23
+        width: 172
+        height: 89
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bbaa4a451cefdd14ce724af082caa8
+      internalID: 321657255628842075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HauntSheet__haunt
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 30
+        width: 116
+        height: 82
+      alignment: 9
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aef59fc4d2bfa220cd932e22323e3c4
+      internalID: 4225697527071868291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillIcons__PhantomActions-Vanish
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 5
+        width: 115
+        height: 107
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e25e732581dbdd441ebbe36d3dc9b05
+      internalID: 734209582285410925
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: SkillIcons__PhantomAction-Reappear
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 5
+        width: 115
+        height: 107
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e99c622fc89390347e712124292ee1f6
+      internalID: 1981232590082396498
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: KickBan__ICON-ReportPlayerStandard
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 0
+        width: 237
+        height: 180
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba80d43dc0b15542217a8fc312e9ec50
+      internalID: 3310495918776435247
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mod__mod
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 74
+        width: 111
+        height: 106
+      alignment: 9
+      pivot: {x: 0.4954955, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17519ba2890ae252b779c8883dccff75
+      internalID: 3145925622253839557
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Buttons__roles_protect_ability: 2841028593003419500
+      Buttons__roles_shapeshift_ability: 49730025227050552
+      Buttons__roles_vent_ability: 3813924623333340447
+      Buttons__sabotage: 2250871010411845619
+      Buttons__vent: 1258240318432196483
+      HauntSheet__HauntButton-GhostsInactive: 1717792355818442393
+      HauntSheet__Hauntbutton-GhostsActive: 321657255628842075
+      HauntSheet__haunt: 4225697527071868291
+      SkillIcons__PhantomActions-Vanish: 734209582285410925
+      SkillIcons__PhantomAction-Reappear: 1981232590082396498
+      KickBan__ICON-ReportPlayerStandard: 3310495918776435247
+      mod__mod: 3145925622253839557
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: eclipse-assets
+  assetBundleVariant: 

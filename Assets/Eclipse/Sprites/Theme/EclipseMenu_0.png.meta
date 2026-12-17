@@ -1,0 +1,325 @@
+fileFormatVersion: 2
+guid: 564992b9a3aa7e76ae3d0a0241de580d
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 25
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 0
+    compressionQuality: 100
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Click
+      rect:
+        serializedVersion: 2
+        x: 1368
+        y: 532
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e695b48b69f3eb28497b813ae3f733
+      internalID: 930391789689491526
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Hover
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de36cd8f6e539bb4fe3e1753a8e0687f
+      internalID: 1285204248939378781
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Inactive
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 0
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2eb28fc4e4df5cf2e57c69e903b16a
+      internalID: 2254164630331381403
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-EnterCode-Click
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 0
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a4d6bbad7e49e6073650692a5a1423
+      internalID: 3614441407921099654
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-EnterCode-Hover
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 0
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8bc9a27ee59c6fa47f08a9c1234b2c8
+      internalID: 2180994845558686766
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-EnterCode-Inactive
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 0
+        width: 378
+        height: 264
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef7a47196dc32b41717ca57cb4a99a2
+      internalID: 3536264313884676828
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-FindGame-Click
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 268
+        width: 450
+        height: 528
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2623c9ccf4bb4ea8e64b762a015911f
+      internalID: 1669941714443025809
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-FindGame-Hover
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 268
+        width: 450
+        height: 528
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72674b95313c5d9e781905a50a11f334
+      internalID: 1559666514677602829
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Online_EnterCode_CreateLobby__IMAGE-FindGame-Inactive
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 268
+        width: 450
+        height: 528
+      alignment: 9
+      pivot: {x: 0.5000000, y: 0.5000000}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228d90c847e29c73879b5a2154039714
+      internalID: 2550406497701565591
+      vertices: []
+      indices:
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID:
+    internalID: 0
+    vertices: []
+    indices:
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Click: 930391789689491526
+      Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Hover: 1285204248939378781
+      Online_EnterCode_CreateLobby__IMAGE-CreateLobby-Inactive: 2254164630331381403
+      Online_EnterCode_CreateLobby__IMAGE-EnterCode-Click: 3614441407921099654
+      Online_EnterCode_CreateLobby__IMAGE-EnterCode-Hover: 2180994845558686766
+      Online_EnterCode_CreateLobby__IMAGE-EnterCode-Inactive: 3536264313884676828
+      Online_EnterCode_CreateLobby__IMAGE-FindGame-Click: 1669941714443025809
+      Online_EnterCode_CreateLobby__IMAGE-FindGame-Hover: 1559666514677602829
+      Online_EnterCode_CreateLobby__IMAGE-FindGame-Inactive: 2550406497701565591
+  mipmapLimitGroupName:
+  pSDRemoveMatte: 0
+  userData:
+  assetBundleName: eclipse-assets
+  assetBundleVariant:
